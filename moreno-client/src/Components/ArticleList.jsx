@@ -9,7 +9,7 @@ const ArticleList = ({ articles }) => {
                     <div className="flex aspect-4/3 items-center justify-center rounded-[1.25rem] bg-zinc-200 mb-4">
                         <div className="h-16 w-16 border-2 border-zinc-300 bg-zinc-100 rounded" />
                     </div>
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-zinc-500">
+                    <p className="text-[12px] font-semibold uppercase tracking-[0.24em] text-zinc-500">
                         Article {String(index + 1).padStart(2, '0')}
                     </p>
                     <h3 className="mt-2 text-lg font-bold text-zinc-900 leading-tight">{article.title}</h3>
