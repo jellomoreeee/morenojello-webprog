@@ -12,7 +12,7 @@ const articleImages = [
     pinImage,
     laceImage,
     notebookImage,
-];
+]; 
 
 const ArticleList = ({ articles }) => {
     return (
@@ -34,7 +34,7 @@ const ArticleList = ({ articles }) => {
                         {article.content[0].substring(0, 120)}...
                     </p>
                     <Link to={`/articles/${article.name}`}>
-                        <Button className="mt-4">Read More</Button>
+                        <Button className="mt-4">Read More here</Button>
                     </Link>
                 </article>
             ))}
