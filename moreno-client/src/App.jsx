@@ -6,6 +6,7 @@ import ArticlePage from './Pages/ArticlePage';
 import HomePage from './Pages/HomePage';
 import AboutPage from './Pages/AboutPage';
 import ArticleListPage from './Pages/ArticleListPage';
+import DashboardPage from './Pages/DashboardPage';
 
 import AuthLayout from './Layouts/AuthLayout';
 import SignInPage from './Pages/AuthPages/SignInPage';
@@ -34,6 +35,10 @@ const routes = [
       {
         path: 'articles/:name',
         element: <ArticlePage />,
+      },
+      {
+        path: 'dashboard',
+        element: <DashboardPage />,
       },
     ],
   },

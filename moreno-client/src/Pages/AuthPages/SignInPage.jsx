@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import Button from '../../Components/Button';
 
 
@@ -13,6 +13,13 @@ const actionButtonClassName = 'w-full rounded-xl py-3 text-[11px] tracking-[0.2e
 
 
 const SignInPage = () => {
+ const navigate = useNavigate();
+
+ const handleSubmit = (event) => {
+ event.preventDefault();
+ navigate('/dashboard');
+ };
+
  return (
 <>
 <h1 className="text-3xl font-bold tracking-tight text-zinc-900 sm:text-4xl">Log In</h1>
@@ -22,7 +29,7 @@ const SignInPage = () => {
 
 
 
- <form className="mt-8 space-y-5">
+ <form className="mt-8 space-y-5" onSubmit={handleSubmit}>
 <div>
 <label htmlFor="signin-email" className="text-sm font-medium text-zinc-700">
  Email Address
