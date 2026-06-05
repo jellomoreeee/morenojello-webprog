@@ -1,4 +1,7 @@
 import Button from '../Components/Button';
+import notebookImage from '../assets/notebook.jpg';
+import tshirtImage from '../assets/t-shirt.jpg';
+import tumblerImage from '../assets/tumbler.jpg';
 
 const HomePage = () => {
   return (
@@ -77,7 +80,11 @@ const HomePage = () => {
         <div className="grid gap-4 md:grid-cols-3">
           <article className="rounded-3xl border-2 border-zinc-900 bg-zinc-100 p-4">
             <div className="flex aspect-4/3 items-center justify-center rounded-[1.25rem] bg-zinc-200">
-              <div className="h-12 w-12 border-2 border-zinc-300 bg-zinc-100" />
+              <img
+                src={tumblerImage}
+                alt="Tumbler"
+                className="feature-card-image"
+              />
             </div>
             <h3 className="mt-4 text-lg font-semibold text-zinc-900">Feature Card One</h3>
             <p className="mt-3 text-sm leading-6 text-zinc-600">
@@ -90,7 +97,11 @@ const HomePage = () => {
 
           <article className="rounded-3xl border-2 border-zinc-900 bg-zinc-100 p-4">
             <div className="flex aspect-4/3 items-center justify-center rounded-[1.25rem] bg-zinc-200">
-              <div className="h-12 w-12 border-2 border-zinc-300 bg-zinc-100" />
+              <img
+                src={tshirtImage}
+                alt="T-shirt"
+                className="feature-card-image"
+              />
             </div>
             <h3 className="mt-4 text-lg font-semibold text-zinc-900">Feature Card Two</h3>
             <p className="mt-3 text-sm leading-6 text-zinc-600">
@@ -103,7 +114,11 @@ const HomePage = () => {
 
           <article className="rounded-3xl border-2 border-zinc-900 bg-zinc-100 p-4">
             <div className="flex aspect-4/3 items-center justify-center rounded-[1.25rem] bg-zinc-200">
-              <div className="h-12 w-12 border-2 border-zinc-300 bg-zinc-100" />
+              <img
+                src={notebookImage}
+                alt="Notebook"
+                className="feature-card-image"
+              />
             </div>
             <h3 className="mt-4 text-lg font-semibold text-zinc-900">Feature Card Three</h3>
             <p className="mt-3 text-sm leading-6 text-zinc-600">
