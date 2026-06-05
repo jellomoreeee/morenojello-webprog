@@ -7,6 +7,9 @@ import HomePage from './Pages/HomePage';
 import AboutPage from './Pages/AboutPage';
 import ArticleListPage from './Pages/ArticleListPage';
 import DashboardPage from './Pages/DashboardPage';
+import DashLayout from './Layouts/DashLayout';
+import ReportsPage from './Pages/DashboardPages/ReportsPage';
+import UsersPage from './Pages/DashboardPages/UsersPage';
 
 import AuthLayout from './Layouts/AuthLayout';
 import SignInPage from './Pages/AuthPages/SignInPage';
@@ -36,9 +39,24 @@ const routes = [
         path: 'articles/:name',
         element: <ArticlePage />,
       },
+    ],
+  },
+  {
+    path: 'dashboard',
+    element: <DashLayout />,
+    errorElement: <NotFoundPage />,
+    children: [
       {
-        path: 'dashboard',
+        path: '',
         element: <DashboardPage />,
+      },
+      {
+        path: 'reports',
+        element: <ReportsPage />,
+      },
+      {
+        path: 'users',
+        element: <UsersPage />,
       },
     ],
   },
